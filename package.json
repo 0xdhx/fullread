@@ -4,9 +4,25 @@
   "description": "Complete, verifiable reads of Reddit data. Reads a thread in full or fails loudly; audits your own account history within Reddit's listing limits and says where the limits are.",
   "license": "MIT",
   "type": "module",
-  "bin": { "fullread": "./bin/fullread.js" },
-  "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test test/" },
-  "files": ["bin/", "src/", "README.md", "LICENSE"],
-  "keywords": ["reddit", "cli", "pagination", "oauth"]
+  "bin": {
+    "fullread": "./bin/fullread.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "reddit",
+    "cli",
+    "pagination",
+    "oauth"
+  ]
 }

@@ -1,0 +1,6 @@
+{
+  "access_token": "synthetic-access-token-AAAABBBBCCCC",
+  "token_type": "bearer",
+  "expires_in": 86400,
+  "scope": "identity history read"
+}

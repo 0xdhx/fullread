@@ -1,0 +1,6 @@
+id,permalink,date,ip,subreddit,gildings,link,parent,body,media
+c0001,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/c0001/,2019-04-27 20:47:32 UTC,,testsubalpha,0,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/,"a top-level comment, with a comma
+and a newline and a ""quoted"" word",
+c0002,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/c0002/,2019-04-27 21:03:00 UTC,,testsubalpha,0,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/,https://www.reddit.com/r/testsubalpha/comments/p0001/example_title/c0001/,a reply to c0001,
+c0003,https://www.reddit.com/r/testsubbeta/comments/p0002/another_title/c0003/,2020-11-02 09:15:00 UTC,,testsubbeta,0,https://www.reddit.com/r/testsubbeta/comments/p0002/another_title/,https://www.reddit.com/r/testsubbeta/comments/p0002/another_title/,a comment in beta,
+c0004,https://www.reddit.com/r/testsubalpha/comments/p0003/third_title/c0004/,2021-06-30 12:00:00 UTC,,testsubalpha,0,https://www.reddit.com/r/testsubalpha/comments/p0003/third_title/,https://www.reddit.com/r/testsubalpha/comments/p0003/third_title/,stale export copy of c0004,
